@@ -1,4 +1,4 @@
-namespace WebApplication1
+namespace Proxima.API
 {
     public class WeatherForecast
     {
